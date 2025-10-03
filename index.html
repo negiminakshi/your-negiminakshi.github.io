@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[Your Name] | Portfolio</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f8f9fa; color: #333; }
+    a { color: #007bff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1, h2, h3 { margin-bottom: 10px; }
+
+    /* Layout */
+    header { background: #2d6cdf; color: #fff; text-align: center; padding: 60px 20px; }
+    header h1 { font-size: 2.5rem; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+
+    section { max-width: 900px; margin: 40px auto; padding: 20px; }
+    .skills ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
+    .skills li { background: #e9ecef; padding: 8px 15px; border-radius: 5px; }
+
+    .projects .project { background: #fff; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .projects h3 { margin-bottom: 8px; }
+    .projects p { margin-bottom: 10px; }
+
+    footer { text-align: center; padding: 20px; background: #2d6cdf; color: #fff; margin-top: 40px; }
+    footer a { color: #fff; margin: 0 10px; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>Hi, I'm [Your Name]</h1>
+    <p>DevOps | Cloud | Automation</p>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>
+      I design and deploy scalable infrastructure using Docker, Kubernetes, Terraform, Jenkins, and AWS. 
+      My focus is on automation, CI/CD pipelines, and cloud-native applications.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Docker</li>
+      <li>Kubernetes</li>
+      <li>Terraform</li>
+      <li>AWS</li>
+      <li>Jenkins</li>
+      <li>Linux</li>
+      <li>Spring Boot</li>
+      <li>GitHub Actions</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Three-Tier Application with Docker Compose</h3>
+      <p>Deployed a Spring Boot app with Nginx & MySQL using Docker Compose. Automated service orchestration, improving scalability and reducing setup time by 70%.</p>
+      <a href="https://github.com/your-username/three-tier-docker-app" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Infrastructure as Code with Terraform</h3>
+      <p>Automated AWS infrastructure (VPC, EC2, Security Groups) using Terraform modules, enabling consistent multi-environment deployments.</p>
+      <a href="https://github.com/your-username/terraform-infra" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>CI/CD Pipeline with Jenkins</h3>
+      <p>Implemented a Jenkins pipeline for Maven-based Java application with Nexus artifact management and automated testing.</p>
+      <a href="https://github.com/your-username/jenkins-pipeline" target="_blank">View on GitHub</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Let’s connect! You can reach me at:</p>
+    <p>
+      <a href="mailto:your.email@example.com">your.email@example.com</a> | 
+      <a href="https://linkedin.com/in/yourlinkedin" target="_blank">LinkedIn</a> | 
+      <a href="https://github.com/your-username" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© [Your Name] | Built with GitHub Pages</p>
+  </footer>
+
+</body>
+</html>
